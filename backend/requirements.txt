@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pdfplumber
+huggingface-hub
+numpy
+python-dotenv
+groq
